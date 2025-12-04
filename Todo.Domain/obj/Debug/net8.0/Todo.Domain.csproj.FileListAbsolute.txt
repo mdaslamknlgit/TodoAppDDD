@@ -1,0 +1,11 @@
+/home/mdaslamknl/Desktop/MdAslam/NET/DDD/Code/Todo/Todo.Domain/bin/Debug/net8.0/Todo.Domain.deps.json
+/home/mdaslamknl/Desktop/MdAslam/NET/DDD/Code/Todo/Todo.Domain/bin/Debug/net8.0/Todo.Domain.dll
+/home/mdaslamknl/Desktop/MdAslam/NET/DDD/Code/Todo/Todo.Domain/bin/Debug/net8.0/Todo.Domain.pdb
+/home/mdaslamknl/Desktop/MdAslam/NET/DDD/Code/Todo/Todo.Domain/obj/Debug/net8.0/Todo.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/mdaslamknl/Desktop/MdAslam/NET/DDD/Code/Todo/Todo.Domain/obj/Debug/net8.0/Todo.Domain.AssemblyInfoInputs.cache
+/home/mdaslamknl/Desktop/MdAslam/NET/DDD/Code/Todo/Todo.Domain/obj/Debug/net8.0/Todo.Domain.AssemblyInfo.cs
+/home/mdaslamknl/Desktop/MdAslam/NET/DDD/Code/Todo/Todo.Domain/obj/Debug/net8.0/Todo.Domain.csproj.CoreCompileInputs.cache
+/home/mdaslamknl/Desktop/MdAslam/NET/DDD/Code/Todo/Todo.Domain/obj/Debug/net8.0/Todo.Domain.dll
+/home/mdaslamknl/Desktop/MdAslam/NET/DDD/Code/Todo/Todo.Domain/obj/Debug/net8.0/refint/Todo.Domain.dll
+/home/mdaslamknl/Desktop/MdAslam/NET/DDD/Code/Todo/Todo.Domain/obj/Debug/net8.0/Todo.Domain.pdb
+/home/mdaslamknl/Desktop/MdAslam/NET/DDD/Code/Todo/Todo.Domain/obj/Debug/net8.0/ref/Todo.Domain.dll
